@@ -1,0 +1,128 @@
+/* a/styles.css — Boris Shakarov & 6-HOUR LIFESTYLE (Obsidian, Crimson & Roman Gold) */
+:root {
+  --bg: #08080A;
+  --surface: #121216;
+  --surface-alt: #0D0D11;
+  --border: #25232A;
+  --crimson: #C81E2B;
+  --crimson-hover: #E63946;
+  --gold: #D4AF37;
+  --gold-soft: #E9CE7B;
+  --ink: #F7F5EF;
+  --muted: #A9A9B5;
+  --max: 1180px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+img { max-width: 100%; display: block; }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem; }
+
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(8, 8, 10, 0.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.24);
+}
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem; padding: 0.95rem 1.5rem; max-width: var(--max); margin: 0 auto; flex-wrap: wrap;
+}
+.brand-mark {
+  display: inline-flex; align-items: center; gap: 0.65rem;
+  text-decoration: none; font-weight: 900; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.95rem;
+}
+.brand-roman {
+  display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 3px;
+  background: rgba(200, 30, 43, 0.16); border: 1px solid rgba(212, 175, 55, 0.55);
+  color: var(--gold-soft); font-family: Georgia, serif; font-weight: 900; font-size: 0.9rem;
+}
+.nav { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+.nav a {
+  text-decoration: none; font-size: 0.8rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.1em; color: #D8D6CE; transition: color 0.18s;
+}
+.nav a:hover, .nav a.active { color: var(--gold-soft); }
+
+/* Sections & Typography */
+.sec { padding: clamp(3.75rem, 6.5vw, 5.5rem) 0; border-bottom: 1px solid #1E1C22; position: relative; }
+.sec-alt { background: var(--surface-alt); }
+.kicker {
+  display: inline-flex; align-items: center; gap: 0.55rem;
+  font-size: 0.74rem; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--gold-soft); margin-bottom: 0.8rem;
+}
+.kicker::before { content: ""; width: 22px; height: 2px; background: var(--crimson); }
+.h1 { font-size: clamp(2.35rem, 5.2vw, 4.1rem); font-weight: 900; line-height: 1.04; letter-spacing: -0.03em; margin: 0 0 1.15rem 0; }
+.h2 { font-size: clamp(1.8rem, 3.6vw, 2.8rem); font-weight: 900; line-height: 1.1; letter-spacing: -0.025em; margin: 0 0 1rem 0; }
+.lead { font-size: clamp(1.02rem, 1.7vw, 1.18rem); color: #CFCFD8; max-width: 650px; margin: 0 0 1.75rem 0; }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  padding: 0.85rem 1.45rem; border-radius: 3px; font-size: 0.82rem; font-weight: 800;
+  text-transform: uppercase; letter-spacing: 0.1em; text-decoration: none; cursor: pointer;
+  border: 1px solid transparent; transition: all 0.18s ease;
+}
+.btn-crimson { background: var(--crimson); color: #FFF; box-shadow: 0 8px 24px rgba(200, 30, 43, 0.34); }
+.btn-crimson:hover { background: var(--crimson-hover); transform: translateY(-1px); }
+.btn-gold { background: var(--gold); color: #08080A; }
+.btn-gold:hover { background: var(--gold-soft); transform: translateY(-1px); }
+.btn-outline { background: transparent; color: var(--ink); border-color: rgba(212, 175, 55, 0.48); }
+.btn-outline:hover { background: rgba(212, 175, 55, 0.12); border-color: var(--gold-soft); }
+
+/* Cards & Grids */
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+@media (max-width: 960px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } }
+
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 1.75rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.card:hover { border-color: rgba(212, 175, 55, 0.45); transform: translateY(-2px); }
+.card-featured { border-top: 3px solid var(--gold); background: linear-gradient(180deg, #1B1618 0%, #121216 100%); }
+
+.badge {
+  display: inline-block; font-size: 0.68rem; font-weight: 800; text-transform: uppercase;
+  letter-spacing: 0.14em; padding: 0.26rem 0.65rem; border-radius: 2px;
+  background: rgba(200, 30, 43, 0.18); color: #FF858D; border: 1px solid rgba(200, 30, 43, 0.45);
+}
+.badge-gold { background: rgba(212, 175, 55, 0.14); color: var(--gold-soft); border-color: rgba(212, 175, 55, 0.45); }
+
+.roman-bg {
+  position: absolute; right: 4%; top: 50%; transform: translateY(-50%);
+  font-family: Georgia, serif; font-size: clamp(10rem, 26vw, 22rem); font-weight: 900;
+  color: rgba(200, 30, 43, 0.06); pointer-events: none; user-select: none; line-height: 1;
+}
+
+/* Interactive 6-Hour Block Bar */
+.block-bar {
+  display: grid; grid-template-columns: repeat(4, 1fr); height: 14px; border-radius: 99px;
+  overflow: hidden; background: #1B1B22; border: 1px solid #2D2B36; gap: 2px;
+}
+.block-seg { transition: width 0.2s ease; }
+
+/* Inputs */
+input, select, textarea {
+  width: 100%; padding: 0.8rem 0.95rem; background: #08080A; color: var(--ink);
+  border: 1px solid #2E2C36; border-radius: 3px; font-family: inherit; font-size: 0.94rem;
+}
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--gold); border-color: var(--gold); }
+label { display: block; font-size: 0.76rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-soft); margin-bottom: 0.35rem; }
+
+/* Footer */
+.site-footer { background: #050507; padding: 3rem 0; font-size: 0.86rem; color: var(--muted); }
+.footer-grid { display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }

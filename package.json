@@ -1,0 +1,10 @@
+{
+  "name": "boris-shakarov-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Boris Shakarov — Scottsdale Entrepreneur, Master Barber, Producer & Author of 6-HOUR LIFESTYLE (ProtectJS Static Site)",
+  "scripts": {
+    "build": "node -e \"console.log('ProtectJS static site ready — zero build step required.')\""
+  }
+}
