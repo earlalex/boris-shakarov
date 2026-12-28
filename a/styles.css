@@ -1,15 +1,19 @@
-/* a/styles.css — Boris Shakarov & 6-HOUR LIFESTYLE (Obsidian, Crimson & Roman Gold) */
+/* a/styles.css — Boris Shakarov: Royal Samarkand Silk-Road & Comedy Stage Entertainer Brand */
 :root {
-  --bg: #08080A;
-  --surface: #121216;
-  --surface-alt: #0D0D11;
-  --border: #25232A;
-  --crimson: #C81E2B;
-  --crimson-hover: #E63946;
-  --gold: #D4AF37;
-  --gold-soft: #E9CE7B;
-  --ink: #F7F5EF;
-  --muted: #A9A9B5;
+  --ivory: #F7F1E5;
+  --paper: #FFFFFF;
+  --sand: #EDE3D0;
+  --cobalt: #143A72;
+  --cobalt-deep: #091932;
+  --cobalt-mid: #102B54;
+  --turquoise: #1698A8;
+  --gold: #D4A03E;
+  --gold-bright: #F0C66B;
+  --gold-soft: #F0C66B;
+  --crimson: #B8352D;
+  --ink: #161412;
+  --muted: #595249;
+  --border: #DDD2BE;
   --max: 1180px;
 }
 
@@ -17,112 +21,326 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  background: var(--bg);
+  background: var(--ivory);
   color: var(--ink);
   font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  line-height: 1.65;
+  line-height: 1.68;
   -webkit-font-smoothing: antialiased;
 }
 a { color: inherit; }
 img { max-width: 100%; display: block; }
-
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem; }
 
-/* Header */
-.site-header {
-  position: sticky; top: 0; z-index: 100;
-  background: rgba(8, 8, 10, 0.94);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(212, 175, 55, 0.24);
+/* UZBEK SAMARKAND REGISTAN GEOMETRIC TILE BORDER */
+.silkroad-border {
+  height: 12px;
+  background-color: var(--cobalt-deep);
+  background-image:
+    repeating-linear-gradient(135deg, rgba(212,160,62,0.75) 0 2px, transparent 2px 12px),
+    repeating-linear-gradient(45deg, rgba(22,152,168,0.65) 0 2px, transparent 2px 12px);
+  border-bottom: 2px solid var(--gold);
 }
-.header-inner {
-  display: flex; align-items: center; justify-content: space-between;
-  gap: 1rem; padding: 0.95rem 1.5rem; max-width: var(--max); margin: 0 auto; flex-wrap: wrap;
-}
-.brand-mark {
-  display: inline-flex; align-items: center; gap: 0.65rem;
-  text-decoration: none; font-weight: 900; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.95rem;
-}
-.brand-roman {
-  display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 3px;
-  background: rgba(200, 30, 43, 0.16); border: 1px solid rgba(212, 175, 55, 0.55);
-  color: var(--gold-soft); font-family: Georgia, serif; font-weight: 900; font-size: 0.9rem;
-}
-.nav { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
-.nav a {
-  text-decoration: none; font-size: 0.8rem; font-weight: 700; text-transform: uppercase;
-  letter-spacing: 0.1em; color: #D8D6CE; transition: color 0.18s;
-}
-.nav a:hover, .nav a.active { color: var(--gold-soft); }
 
-/* Sections & Typography */
-.sec { padding: clamp(3.75rem, 6.5vw, 5.5rem) 0; border-bottom: 1px solid #1E1C22; position: relative; }
-.sec-alt { background: var(--surface-alt); }
+/* DISTINCT ROYAL SAMARKAND ENTERTAINER MASTHEAD */
+.editorial-header {
+  background: linear-gradient(180deg, #071327 0%, #0D2245 100%);
+  border-bottom: 1px solid rgba(212, 160, 62, 0.35);
+  color: #FFFFFF;
+}
+.masthead-top {
+  max-width: var(--max); margin: 0 auto; padding: 1.15rem 1.5rem 0.95rem;
+  display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.45rem;
+}
+.masthead-brand {
+  display: inline-flex; align-items: center; gap: 1rem; text-decoration: none;
+}
+.masthead-crest {
+  width: 62px; height: 62px; border-radius: 12px; object-fit: cover;
+  border: 2px solid var(--gold);
+  box-shadow: 0 0 0 3px rgba(22,152,168,0.28), 0 8px 22px rgba(0,0,0,0.45);
+}
+.masthead-name {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.6rem, 3.1vw, 2.25rem); font-weight: 700;
+  letter-spacing: 0.14em; text-transform: uppercase; color: #FFFFFF;
+  line-height: 1;
+}
+.masthead-sub {
+  font-size: 0.72rem; font-weight: 800; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--gold-bright);
+  margin-top: 0.3rem;
+}
+
+.masthead-nav-bar {
+  background: rgba(9, 25, 50, 0.96);
+  backdrop-filter: blur(10px);
+  position: sticky; top: 0; z-index: 100;
+  border-bottom: 2px solid var(--gold);
+  box-shadow: 0 8px 24px rgba(5, 12, 26, 0.22);
+}
+.masthead-nav {
+  max-width: var(--max); margin: 0 auto; padding: 0.72rem 1.5rem;
+  display: flex; align-items: center; justify-content: center; gap: 1.65rem; flex-wrap: wrap;
+}
+.masthead-nav a {
+  text-decoration: none; font-size: 0.77rem; font-weight: 800;
+  text-transform: uppercase; letter-spacing: 0.14em; color: #CFD9EB;
+  padding: 0.28rem 0; border-bottom: 2px solid transparent; transition: all 0.15s;
+}
+.masthead-nav a:hover, .masthead-nav a.active { color: var(--gold-bright); border-bottom-color: var(--gold); }
+.masthead-nav .nav-book-pill {
+  background: linear-gradient(135deg, var(--gold) 0%, #E7BA5E 100%);
+  color: #091932 !important; padding: 0.45rem 1.05rem;
+  border-radius: 999px; border: 1px solid #FFF2CE;
+  box-shadow: 0 4px 14px rgba(212,160,62,0.35);
+}
+.masthead-nav .nav-book-pill:hover { transform: translateY(-1px); background: var(--gold-bright); }
+
+/* DRAMATIC ROYAL SAMARKAND SPOTLIGHT HERO */
+.hero-spotlight {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(2.8rem, 5.5vw, 4.75rem) 0 0;
+  background:
+    radial-gradient(circle at 76% 36%, rgba(212, 160, 62, 0.26) 0%, rgba(22, 152, 168, 0.14) 32%, transparent 62%),
+    radial-gradient(circle at 18% 18%, rgba(22, 152, 168, 0.2) 0%, transparent 45%),
+    linear-gradient(135deg, #071327 0%, #0E2750 52%, #163C74 100%);
+  color: #FFFFFF;
+  border-bottom: 4px solid var(--gold);
+}
+.hero-spotlight::before {
+  content: "";
+  position: absolute; inset: 0; pointer-events: none; opacity: 0.08;
+  background-image:
+    repeating-linear-gradient(45deg, #D4A03E 0 1px, transparent 1px 28px),
+    repeating-linear-gradient(-45deg, #1698A8 0 1px, transparent 1px 28px);
+}
+.hero-spotlight .wrap { position: relative; z-index: 2; }
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  align-items: end;
+  gap: 2.5rem;
+}
+@media (max-width: 960px) { .hero-grid { grid-template-columns: 1fr; align-items: center; } }
+
+.hero-copy { padding-bottom: clamp(2.5rem, 5vw, 4.25rem); }
+.hero-spotlight .kicker { color: var(--gold-bright); }
+.hero-spotlight .h1 {
+  color: #FFFFFF;
+  text-shadow: 0 4px 24px rgba(0,0,0,0.35);
+}
+.hero-gold-accent {
+  background: linear-gradient(90deg, #F6D27B 0%, #D4A03E 55%, #5CE1EA 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.hero-spotlight .lead { color: #DCE6F7; max-width: 610px; font-size: 1.08rem; }
+
+.hero-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.85rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid rgba(212, 160, 62, 0.3);
+}
+@media (max-width: 640px) { .hero-metrics { grid-template-columns: repeat(2, 1fr); } }
+.metric-chip {
+  background: rgba(7, 19, 39, 0.62);
+  border: 1px solid rgba(212, 160, 62, 0.35);
+  border-radius: 8px;
+  padding: 0.7rem 0.8rem;
+}
+.metric-chip strong {
+  display: block; font-family: Georgia, serif; font-size: 1.15rem;
+  color: var(--gold-bright); line-height: 1.15;
+}
+.metric-chip span {
+  display: block; font-size: 0.72rem; color: #C2D0E6;
+  text-transform: uppercase; letter-spacing: 0.08em; margin-top: 0.2rem;
+}
+
+/* Transparent Cutout Portrait Stage on Royal Registan Arch */
+.hero-cutout-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-top: 0.75rem;
+}
+.cutout-arch {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(410px, 92%);
+  height: 88%;
+  border-radius: 230px 230px 0 0;
+  background:
+    radial-gradient(circle at 50% 28%, rgba(240, 198, 107, 0.38) 0%, rgba(22, 152, 168, 0.22) 45%, rgba(7, 19, 39, 0.65) 100%);
+  border: 2px solid rgba(240, 198, 107, 0.65);
+  border-bottom: none;
+  box-shadow:
+    inset 0 0 0 10px rgba(9, 25, 50, 0.45),
+    0 -10px 60px rgba(212, 160, 62, 0.22);
+  z-index: 0;
+}
+.hero-cutout-img {
+  position: relative;
+  z-index: 1;
+  width: min(395px, 88%);
+  max-height: 580px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 22px 34px rgba(0, 0, 0, 0.55));
+}
+.cutout-caption {
+  position: absolute;
+  bottom: 1.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  width: min(430px, 96%);
+  background: rgba(7, 19, 39, 0.92);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--gold);
+  border-left: 4px solid var(--turquoise);
+  border-radius: 8px;
+  padding: 0.72rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  font-size: 0.74rem;
+  color: #D7E2F4;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+/* SECTIONS */
+.sec { padding: clamp(3.25rem, 6vw, 5.25rem) 0; border-bottom: 1px solid var(--border); }
+.sec-sand { background: var(--sand); }
+.sec-cobalt {
+  background:
+    radial-gradient(circle at 82% 16%, rgba(22, 152, 168, 0.24) 0%, transparent 45%),
+    radial-gradient(circle at 14% 85%, rgba(212, 160, 62, 0.16) 0%, transparent 45%),
+    linear-gradient(160deg, #091932 0%, #122E5B 100%);
+  color: #F7F1E5;
+  border-bottom: 4px solid var(--gold);
+}
+.sec-cobalt p, .sec-cobalt .lead { color: #D4E0F2; }
+.sec-cobalt .kicker { color: var(--gold-bright); }
+.sec-cobalt .h1, .sec-cobalt .h2, .sec-cobalt .h3 { color: #FFFFFF; }
+
 .kicker {
   display: inline-flex; align-items: center; gap: 0.55rem;
-  font-size: 0.74rem; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase;
-  color: var(--gold-soft); margin-bottom: 0.8rem;
+  font-size: 0.74rem; font-weight: 800; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--turquoise); margin-bottom: 0.75rem;
 }
-.kicker::before { content: ""; width: 22px; height: 2px; background: var(--crimson); }
-.h1 { font-size: clamp(2.35rem, 5.2vw, 4.1rem); font-weight: 900; line-height: 1.04; letter-spacing: -0.03em; margin: 0 0 1.15rem 0; }
-.h2 { font-size: clamp(1.8rem, 3.6vw, 2.8rem); font-weight: 900; line-height: 1.1; letter-spacing: -0.025em; margin: 0 0 1rem 0; }
-.lead { font-size: clamp(1.02rem, 1.7vw, 1.18rem); color: #CFCFD8; max-width: 650px; margin: 0 0 1.75rem 0; }
+.kicker::before { content: "✦"; color: var(--gold); font-size: 0.9rem; }
+.h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2.45rem, 5vw, 4.1rem); font-weight: 700;
+  line-height: 1.04; letter-spacing: -0.02em; margin: 0 0 1.1rem; color: var(--cobalt-deep);
+}
+.h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.8rem, 3.4vw, 2.65rem); font-weight: 700;
+  line-height: 1.12; letter-spacing: -0.015em; margin: 0 0 0.9rem; color: var(--cobalt-deep);
+}
+.h3 { font-family: Georgia, serif; font-size: 1.25rem; font-weight: 700; margin: 0 0 0.5rem; color: var(--cobalt-deep); }
+.lead { font-size: 1.06rem; color: var(--muted); max-width: 680px; margin: 0 0 1.65rem; }
 
-/* Buttons */
+/* BUTTONS */
 .btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
-  padding: 0.85rem 1.45rem; border-radius: 3px; font-size: 0.82rem; font-weight: 800;
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem;
+  padding: 0.85rem 1.45rem; border-radius: 5px; font-size: 0.8rem; font-weight: 800;
   text-transform: uppercase; letter-spacing: 0.1em; text-decoration: none; cursor: pointer;
-  border: 1px solid transparent; transition: all 0.18s ease;
+  border: 1px solid transparent; transition: all 0.18s;
 }
-.btn-crimson { background: var(--crimson); color: #FFF; box-shadow: 0 8px 24px rgba(200, 30, 43, 0.34); }
-.btn-crimson:hover { background: var(--crimson-hover); transform: translateY(-1px); }
-.btn-gold { background: var(--gold); color: #08080A; }
-.btn-gold:hover { background: var(--gold-soft); transform: translateY(-1px); }
-.btn-outline { background: transparent; color: var(--ink); border-color: rgba(212, 175, 55, 0.48); }
-.btn-outline:hover { background: rgba(212, 175, 55, 0.12); border-color: var(--gold-soft); }
+.btn-cobalt { background: var(--cobalt); color: #FFF; }
+.btn-cobalt:hover { background: var(--cobalt-deep); transform: translateY(-1px); }
+.btn-gold {
+  background: linear-gradient(135deg, var(--gold) 0%, #E7BC60 100%);
+  color: #091932; border-color: #F6D88C;
+  box-shadow: 0 6px 20px rgba(212,160,62,0.3);
+}
+.btn-gold:hover { background: var(--gold-bright); transform: translateY(-1px); }
+.btn-turquoise { background: var(--turquoise); color: #FFF; }
+.btn-turquoise:hover { background: #117C8A; transform: translateY(-1px); }
+.btn-outline { background: transparent; color: var(--cobalt-deep); border-color: var(--cobalt); }
+.btn-outline:hover { background: var(--cobalt); color: #FFF; }
+.hero-spotlight .btn-outline, .sec-cobalt .btn-outline { color: #FFFFFF; border-color: rgba(240, 198, 107, 0.7); }
+.hero-spotlight .btn-outline:hover, .sec-cobalt .btn-outline:hover { background: var(--gold); color: #091932; border-color: var(--gold); }
 
-/* Cards & Grids */
+/* LAYOUT & EDITORIAL CARDS */
 .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
 .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
 .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
 @media (max-width: 960px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } }
 
 .card {
-  background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 1.75rem;
-  transition: border-color 0.2s, transform 0.2s;
+  background: var(--paper); border: 1px solid var(--border);
+  border-radius: 10px; padding: 1.65rem;
+  box-shadow: 0 6px 22px rgba(9, 25, 50, 0.06);
+  transition: transform 0.18s, border-color 0.18s, box-shadow 0.18s;
 }
-.card:hover { border-color: rgba(212, 175, 55, 0.45); transform: translateY(-2px); }
-.card-featured { border-top: 3px solid var(--gold); background: linear-gradient(180deg, #1B1618 0%, #121216 100%); }
+.card:hover { border-color: var(--gold); transform: translateY(-3px); box-shadow: 0 12px 30px rgba(9, 25, 50, 0.11); }
+.card-uzbek {
+  border-top: 4px solid var(--cobalt);
+  border-bottom: 2px solid rgba(212,160,62,0.5);
+  position: relative;
+}
+.sec-cobalt .card {
+  background: rgba(7, 19, 39, 0.78);
+  border-color: rgba(212, 160, 62, 0.45);
+  color: #F7F1E5;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+.quote-pull {
+  font-family: Georgia, serif; font-style: italic;
+  font-size: clamp(1.2rem, 2.2vw, 1.55rem); line-height: 1.5;
+  color: var(--cobalt-deep); border-left: 4px solid var(--gold);
+  background: rgba(212,160,62,0.09);
+  padding: 1rem 1.35rem; border-radius: 0 8px 8px 0; margin: 1.5rem 0;
+}
 
 .badge {
-  display: inline-block; font-size: 0.68rem; font-weight: 800; text-transform: uppercase;
-  letter-spacing: 0.14em; padding: 0.26rem 0.65rem; border-radius: 2px;
-  background: rgba(200, 30, 43, 0.18); color: #FF858D; border: 1px solid rgba(200, 30, 43, 0.45);
+  display: inline-block; font-size: 0.7rem; font-weight: 800; text-transform: uppercase;
+  letter-spacing: 0.12em; padding: 0.28rem 0.7rem; border-radius: 999px;
+  background: rgba(20,58,114,0.12); color: var(--cobalt); border: 1px solid rgba(20,58,114,0.24);
 }
-.badge-gold { background: rgba(212, 175, 55, 0.14); color: var(--gold-soft); border-color: rgba(212, 175, 55, 0.45); }
+.badge-gold { background: rgba(212,160,62,0.18); color: #8A5E10; border-color: rgba(212,160,62,0.5); }
+.badge-turquoise { background: rgba(22,152,168,0.14); color: #0E6E7A; border-color: rgba(22,152,168,0.38); }
+.sec-cobalt .badge-gold, .hero-spotlight .badge-gold { background: rgba(212,160,62,0.22); color: var(--gold-bright); border-color: rgba(240,198,107,0.5); }
 
-.roman-bg {
-  position: absolute; right: 4%; top: 50%; transform: translateY(-50%);
-  font-family: Georgia, serif; font-size: clamp(10rem, 26vw, 22rem); font-weight: 900;
-  color: rgba(200, 30, 43, 0.06); pointer-events: none; user-select: none; line-height: 1;
+/* PILLAR TABS & DAY BUILDER */
+.pillar-btn {
+  padding: 0.65rem 1.05rem; border-radius: 999px; cursor: pointer;
+  font-size: 0.78rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+  background: var(--paper); color: var(--cobalt-deep); border: 1px solid var(--border);
 }
+.pillar-btn.active { background: var(--cobalt); color: #FFF; border-color: var(--gold); }
 
-/* Interactive 6-Hour Block Bar */
-.block-bar {
-  display: grid; grid-template-columns: repeat(4, 1fr); height: 14px; border-radius: 99px;
-  overflow: hidden; background: #1B1B22; border: 1px solid #2D2B36; gap: 2px;
-}
-.block-seg { transition: width 0.2s ease; }
-
-/* Inputs */
 input, select, textarea {
-  width: 100%; padding: 0.8rem 0.95rem; background: #08080A; color: var(--ink);
-  border: 1px solid #2E2C36; border-radius: 3px; font-family: inherit; font-size: 0.94rem;
+  width: 100%; padding: 0.78rem 0.9rem; background: var(--ivory); color: var(--ink);
+  border: 1px solid var(--border); border-radius: 6px; font-family: inherit; font-size: 0.94rem;
 }
-input:focus, select:focus, textarea:focus { outline: 2px solid var(--gold); border-color: var(--gold); }
-label { display: block; font-size: 0.76rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-soft); margin-bottom: 0.35rem; }
+input:focus, select:focus, textarea:focus { outline: 2px solid rgba(212,160,62,0.35); border-color: var(--cobalt); }
+label {
+  display: block; font-size: 0.74rem; font-weight: 800; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--cobalt); margin-bottom: 0.35rem;
+}
 
-/* Footer */
-.site-footer { background: #050507; padding: 3rem 0; font-size: 0.86rem; color: var(--muted); }
-.footer-grid { display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
+.site-footer {
+  background: linear-gradient(180deg, #091932 0%, #050F20 100%);
+  color: #CBD6E8; padding: 3.25rem 0; font-size: 0.86rem;
+  border-top: 3px solid var(--gold);
+}
+.site-footer a { color: var(--gold-bright); text-decoration: none; }
+.site-footer a:hover { text-decoration: underline; }
